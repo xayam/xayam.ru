@@ -78,17 +78,4 @@
             </annotation>
         </description>
     </item>
-    <item active="true">
-        <id>xayam.org</id>
-        <description>
-            <name>
-                <ru>xayam.org</ru>
-                <en>xayam.org</en>
-            </name>
-            <annotation>
-                <ru>Второй сайт проекта КСАЯМ, связан со школой XAYAM и бесплатными курсами (в разработке)</ru>
-                <en>Второй сайт проекта КСАЯМ, связан со школой XAYAM и бесплатными курсами (в разработке)</en>
-            </annotation>
-        </description>
-    </item>
 </map>

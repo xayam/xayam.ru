@@ -21,4 +21,9 @@
         <ru>XRereflect</ru>
         <en>XRereflect</en>
     </item>
+	<item active="true">
+        <id>xayam.org</id>
+		<ru>xayam.org</ru>
+        <en>xayam.org</en>
+    </item>
 </menu>

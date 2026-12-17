@@ -11,7 +11,7 @@
         <ru>Шахматные фигуры&amp;Кости</ru>
         <en>Chess figures&amp;Dices</en>
     </item>
-    <item active="true">
+    <item active="false">
         <id>chess-boards</id>
         <ru>Шахматные доски</ru>
         <en>Chess boards</en>
@@ -21,7 +21,7 @@
         <ru>Изделия из дерева&amp;фанеры</ru>
         <en>Wood</en>
     </item>
-    <item active="true">
+    <item active="false">
         <id>boxes</id>
         <ru>Сумки&amp;Рюкзаки&amp;Коробки</ru>
         <en>Bugs&amp;Boxes</en>

@@ -1,13 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <slider>
     <ru>
-        <item active="true">
+        <item active="false">
             <href>https://www.avito.ru/moskva/sport_i_otdyh/nabor_4_v_1_dlya_igry_v_varianty_shahmat_8008956602</href>
             <src>x/xmap/catalog/chess-figures/8008956602.jpg</src>
             <title>Набор 4 в 1 для игры в варианты шахмат</title>
         </item>
         <item active="true">
-            <href>https://www.avito.ru/moskva/sport_i_otdyh/dicechess_-_shahmaty_s_kubikami_buk_20_mm_6_shtuk_7977171085</href>
+            <href>https://www.ozon.ru/product/dicechess-shahmaty-s-kubikami-parenaya-grusha-15-mm-6-shtuk-5372452371</href>
+            <src>x/xmap/catalog/chess-figures/5372452371.jpg</src>
+            <title>DiceChess - Шахматы с кубиками, пареная груша, 15 мм, 6 штук</title>
+        </item>
+        <item active="true">
+            <href>https://www.ozon.ru/product/dicechess-shahmaty-s-kubikami-buk-20-mm-6-shtuk-5128263238</href>
             <src>x/xmap/catalog/chess-figures/7977171085.jpg</src>
             <title>DiceChess - Шахматы с кубиками, бук, 20 мм, 6 штук</title>
         </item>
